@@ -1611,7 +1611,7 @@ def pick(entries, category, day, check):
     return candidates[0], state, size
 
 
-def review_manifest(entries, day, days, path):
+def review_manifest(entries, day, days, path, measure_images=True):
     """
     What is coming, for someone to look at before it ships.
 
@@ -1634,6 +1634,14 @@ def review_manifest(entries, day, days, path):
     """
     import translate
     load_translations()
+    previous = {}
+    try:
+        with open(path) as fh:
+            old = json.load(fh)
+        previous = dict(old.get("measurements") or {})
+        previous.update({row["id"]: row for row in old.get("items", [])})
+    except (OSError, ValueError):
+        pass
     themes = [s for s, _ in THEMES]
     eras = [s for s, _, _, _ in ERAS]
     topics = themes + eras + [c for c in
@@ -1652,6 +1660,8 @@ def review_manifest(entries, day, days, path):
             # vetoed -- otherwise a second pass re-asks about every map
             # refused in the first.
             entry = pick(subset, topic, that_day, check=False)[0]
+            if str(entry["id"]) in vetoed():
+                continue
             # The caption as shown, and what it was made from. A flag is
             # no use to whoever has to diagnose it without the source
             # and the language it was read as: the three together say
@@ -1707,12 +1717,18 @@ def review_manifest(entries, day, days, path):
         return row
 
     rows = list(found.values())
+    if not measure_images:
+        for row in rows:
+            old = previous.get(row["id"], {})
+            same_image = old.get("thumb") == row.get("thumb")
+            row["density"] = old.get("density") if same_image else None
+            row["state"] = "cached" if row["density"] is not None else "unchecked"
     # Two passes, as warm() does: a render that ran past the timeout on
     # the first pass has usually finished by the second, and asking
     # again reads it from cache rather than making it twice. Without
     # this, 139 of 706 came back unmeasured and sorted to the top of the
     # list, which buries the maps actually worth looking at.
-    for attempt in (1, 2):
+    for attempt in ((1, 2) if measure_images else ()):
         todo = [r for r in rows if r.get("density") is None]
         if not todo:
             break
@@ -1720,6 +1736,10 @@ def review_manifest(entries, day, days, path):
             list(pool.map(measure, todo))
     for row in rows:
         row.pop("_entry", None)
+    # Keep observations for thin images too: otherwise an offline rebuild
+    # would forget why they were dropped and re-offer them as unmeasured.
+    measurements = {row["id"]: {"thumb": row["thumb"], "density": row["density"]}
+                    for row in rows}
     # Drop what the daily job will reject anyway. A map under the ink
     # bar never reaches a screen -- it is probed on the day it becomes
     # the middle of the feed and a stand-in takes its place -- so asking
@@ -1739,6 +1759,7 @@ def review_manifest(entries, day, days, path):
         row["rank"] = n + 1
     out = {
         "kind": "map-of-the-day",
+        "measurements": measurements,
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "from": (day + timedelta(days=3)).isoformat(),
         "to": (day + timedelta(days=2 + days)).isoformat(),
@@ -2774,7 +2795,8 @@ def main():
 
     if args.review:
         return review_manifest(entries, day, args.review,
-                               os.path.join(HERE, "review.json"))
+                               os.path.join(HERE, "review.json"),
+                               measure_images=not args.no_check)
 
     if args.curate:
         return curate_manifest(entries, day,
