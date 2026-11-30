@@ -728,3 +728,31 @@ Text flags request editorial cleanup as well as translation. See
 proper-name rules and 120-character limit. New or edited corrections receive
 a style check before the rewrite workflow can merge its PR; old corrections
 are not mass-reformatted. Mechanical checks establish formatting, not accuracy.
+
+
+## Refreshing the review pages
+
+The device feed, review manifests and generated HTML are separate outputs.
+A GitHub Pages deployment publishes `docs/`; it does not regenerate the
+review queue or reread caption corrections. To refresh everything from the
+current repository decisions, run:
+
+```bash
+python3 rebuild_reviews.py
+```
+
+This rebuilds `review.json`, `curate.json`, `docs/index.html` and
+`docs/curate.html` together. It uses cached image measurements and does not
+contact archives; new images remain unmeasured until the normal daily job.
+Vetoed items are not offered again, and valid caption corrections and flag
+status are read afresh. `review_page.py` alone only renders existing manifests.
+
+Applying review decisions now runs this refresh before committing. Changes
+to corrections or other review inputs also trigger Refresh Review Pages.
+The caption-rewrite job explicitly dispatches that refresh after merging,
+because a merge with the workflow token does not trigger another push workflow.
+The refresh, daily and decision workflows explicitly request a Pages build
+with Pages write permission, so the generated site is actually published.
+A refresh failure stops publication rather than reporting success with stale
+HTML. If main changes while the refresh is building, it regenerates against
+those new inputs before retrying the push.
