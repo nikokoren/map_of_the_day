@@ -191,8 +191,8 @@ jobs:
             Run `python3 pending_rewrites.py` in the repository root. It
             lists flagged captions that have no replacement written yet.
 
-            For each one, work out what the translator actually got wrong,
-            then write the caption that should have been there into
+            For each one, diagnose the translation or formatting problem,
+            then write a display-ready caption into
             corrections.json, keyed by the item's id:
 
               "<id>": {
@@ -211,9 +211,19 @@ jobs:
               a restaurant is not vocabulary -- this whole mechanism exists
               because a translator rendered Antietam as "Antimony" and
               Nafplio as "Napple".
-            - Where a caption was never translated, the archive's own words
-              are the source. Translate them properly; do not paraphrase,
-              and do not invent detail the caption does not carry.
+            - Write a single natural English headline, even when the source
+              is already English. Lead with the place, subject, or event
+              that distinguishes the map. Keep the geographic scope and
+              historical meaning. Use natural capitalization and punctuation.
+            - Fit the full headline within daily.TITLE_LIMIT (120 characters).
+              Cut catalogue punctuation, sheet numbers, scale statements and
+              redundant subtitles. Leave creator and publication details to
+              the existing byline. Keep a date if it identifies the event
+              depicted, as in "Siege of Namur, 1695". Never invent detail.
+            - For example, "Kaart van Namen en omgeving tijdens het beleg,
+              1695" can read "Namur and its surroundings during the 1695
+              siege". Preserve meaningful proper names and use a familiar
+              English place name where one exists.
             - Say in "note" what the fault was, specifically. "Mistranslated"
               helps nobody; "debouquemens is an 18th-century naval term for
               the channels out of the Antilles, half-copied into deboutmen"
@@ -230,6 +240,32 @@ jobs:
             Change corrections.json and nothing else. Do not commit, do not
             push, and do not open a pull request -- the workflow does that
             with whatever you leave in the working tree.
+
+      - name: Check new captions fit the panel
+        if: steps.waiting.outputs.pending != '0' && steps.gate.outputs.ready == 'true'
+        run: |
+          python3 - <<'PY'
+          import json
+          import subprocess
+
+          import daily
+
+          previous = json.loads(subprocess.check_output(
+              ["git", "show", "HEAD:corrections.json"], text=True))
+          problems = []
+          for item, fix in daily.corrections().items():
+              if fix == previous.get(item):
+                  continue
+              title = fix.get("title", "")
+              if (not isinstance(title, str) or not title
+                      or title != title.strip() or len(title.splitlines()) != 1
+                      or len(title) > daily.TITLE_LIMIT
+                      or title != daily.clean_catalogue(title)):
+                  problems.append(item)
+          if problems:
+              raise SystemExit("Expected a clean, single-line panel headline "
+                               "on: " + ", ".join(problems))
+          PY
 
       # Deliberately not Claude's job. Opening the pull request is
       # mechanical, and leaving it to the prompt means it depends on which

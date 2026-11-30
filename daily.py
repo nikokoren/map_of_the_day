@@ -24,6 +24,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 
@@ -485,12 +486,24 @@ def is_broad(topic):
     return topic == "all" or topic.startswith("era-")
 
 
+def unwanted_motif(entry):
+    """Recurring Washington administrative sheets repeatedly vetoed in review."""
+    title = entry.get("t") or ""
+    return (bool(re.search(
+        r"\b(?:permanent system of highways|(?:public|u\.?s\.?) reservations)\b",
+        title, re.I))
+        and is_capital(entry) and str(entry["id"]) not in starred())
+
+
+def is_birds_eye(entry):
+    return "birds-eye-views" in (entry.get("g") or [])
+
+
 def held_back(entry, topic):
     """
     Whether a map is kept out of a selection it was not chosen for.
 
-    Two different rules, because the two groups are crowded in different
-    ways. The United States, and Washington within it, are thinned to a
+    The United States, and Washington within it, are thinned to a
     share -- plenty of both is worth seeing, and 82% of the pool is
     American, so dropping either would empty the feed rather than
     balance it. Only where nobody expressed an interest: pick an era and
@@ -513,7 +526,9 @@ def held_back(entry, topic):
 
     Asked at pick time and never used to build a pool.
     """
-    if is_land(entry) or retired_only(entry):
+    if is_land(entry) or retired_only(entry) or unwanted_motif(entry):
+        return True
+    if topic == "all" and is_birds_eye(entry):
         return True
     return is_broad(topic) and crowded_out(entry)
 
@@ -1575,7 +1590,9 @@ def pick(entries, category, day, check):
         # map nobody can ask for arriving where nobody asked.
         sys.stderr.write("  {} {}: every candidate is vetoed\n"
                          .format(category, day.isoformat()))
-        candidates = [e for e in scheduled if not is_land(e)] or scheduled
+        candidates = [e for e in scheduled
+                      if not is_land(e) and not unwanted_motif(e)
+                      and not (category == "all" and is_birds_eye(e))] or scheduled
     if not check or budget_left() <= 0:
         return candidates[0], "skipped", 0
     for entry in candidates:
@@ -1746,14 +1763,49 @@ def review_manifest(entries, day, days, path):
 # self-test
 # ============================================================
 
+def review_terms(entry):
+    return ({("theme", theme) for theme in entry.get("g") or []}
+            | {("subject", subject.casefold().strip())
+               for subject in entry.get("subj") or [] if subject.strip()})
+
+
+def review_preferences(entries):
+    """Estimate whether a theme or subject beats the overall star rate."""
+    stars, vetoes = Counter(), Counter()
+    reviewed = approved = 0
+    for entry in entries:
+        if is_birds_eye(entry):
+            continue
+        item = str(entry["id"])
+        if item in vetoed():
+            vetoes.update(review_terms(entry))
+        elif item in starred():
+            stars.update(review_terms(entry))
+            approved += 1
+        else:
+            continue
+        reviewed += 1
+    if not reviewed:
+        return {}
+    baseline = approved / reviewed
+    # Twenty votes at the overall rate temper small or one-sided samples.
+    return {term: (stars[term] + 20 * baseline) / (votes + 20) - baseline
+            for term, votes in (stars + vetoes).items() if votes >= 8}
+
+
+def highlight_score(entry, preferences):
+    scores = [preferences[term] for term in sorted(review_terms(entry))
+              if term in preferences]
+    return sum(scores) / len(scores) if scores else 0
+
+
 def curate_manifest(entries, day, path):
     """
     The topics nearest their starring threshold, and enough undecided
     maps in each to clear it.
 
-    Ordered by the topic's own rotation rather than by how well the
-    scans render, so what is offered is what that topic will actually
-    serve, in the order it will serve it.
+    Prioritize undecided maps whose themes and subjects resemble
+    approved maps. Use the topic's rotation to break ties.
 
     Rows carry the same field names the postcard recipe emits, so one
     page shell draws both -- the same arrangement review_page.html
@@ -1761,11 +1813,13 @@ def curate_manifest(entries, day, path):
     """
     topics = all_topics(entries)
     progress = star_progress(entries, topics)
+    preferences = review_preferences(entries)
 
     short = sorted(
         (STAR_MIN - progress[topic]["starred"], topic)
         for topic in topics
-        if not progress[topic].get("on") and not progress[topic].get("capped"))
+        if topic.split(CELL_SEP, 1)[0] != "birds-eye-views"
+        and not progress[topic].get("on") and not progress[topic].get("capped"))
 
     chosen, rows, offered = [], {}, 0
     for need, topic in short:
@@ -1777,7 +1831,11 @@ def curate_manifest(entries, day, path):
             continue
         cycle = day_index(day) // total
         free = [e for e in order_for(pool, topic, cycle)
-                if str(e["id"]) not in starred() and e["id"] not in vetoed()]
+                if str(e["id"]) not in starred() and e["id"] not in vetoed()
+                and not is_land(e) and not retired_only(e)
+                and not unwanted_motif(e) and not is_birds_eye(e)]
+        free.sort(key=lambda entry: highlight_score(entry, preferences),
+                  reverse=True)
         # Never past the budget, so the last topic in is trimmed rather
         # than the file overrunning. A topic that only fits in part is
         # still worth offering: its header says how many more it needs
@@ -2138,6 +2196,9 @@ def selftest(entries, day):
                                   if is_broad(t))
                     for n in range(3, 123)]
     broad_served = [e for e in broad_served if e is not None]
+    if any(is_birds_eye(pick(entries, "all", day + timedelta(days=n),
+                             False)[0]) for n in range(120)):
+        failures.append("All Maps served a bird's-eye view")
     us_share = sum(1 for e in broad_served if is_american(e)) / max(
         1, len(broad_served))
     us_raw = sum(1 for e in entries if is_american(e)) / max(1, len(entries))
@@ -2518,6 +2579,9 @@ def selftest(entries, day):
         decided = starred() | {str(i) for i in vetoed()}
         asked = [i for c in offered for i in c["ids"]]
         stale = [i for i in asked if str(i) in decided]
+        if any(is_birds_eye(by_id[str(i)]) or unwanted_motif(by_id[str(i)])
+               for i in asked):
+            failures.append("the curation queue suggested an excluded motif")
         if stale:
             failures.append(
                 "{} of {} maps offered to curate were already starred or "
@@ -2787,7 +2851,17 @@ def main():
             sizes[topic] = len(subset)
 
             standing = standing_day.get(topic)
+            held = (by_id.get(str(standing[item_at]))
+                    if isinstance(standing, list) and len(standing) == len(PICK_FIELDS)
+                    else None)
+            # The broad feed's existing bird's-eye picks also need to move.
+            # Leave the dedicated selection and its published picks alone.
+            if topic == "all" and held is not None and is_birds_eye(held):
+                standing = None
             if still_stands(standing, probe):
+                if held is not None and fix_in_force(held):
+                    standing = standing.copy()
+                    standing[title_at] = title_line(held)
                 day_picks[topic] = standing
                 carried += 1
                 # Warm it whichever day it is on. Every row the file
@@ -2800,7 +2874,6 @@ def main():
                 # map.json and the log want the map, not just the row the
                 # device reads, so resolve it back through the item id
                 # the row carries.
-                held = by_id.get(standing[item_at])
                 if held is not None:
                     picks[topic] = build_payload(held, topic, that_day,
                                                  pool, "carried")
