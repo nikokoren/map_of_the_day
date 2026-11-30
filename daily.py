@@ -1576,6 +1576,8 @@ def pick(entries, category, day, check):
         sys.stderr.write("  {} {}: every candidate is vetoed\n"
                          .format(category, day.isoformat()))
         candidates = [e for e in scheduled if not is_land(e)] or scheduled
+    import review_preferences
+    candidates = review_preferences.current().select(candidates, starred(), vetoed())
     if not check or budget_left() <= 0:
         return candidates[0], "skipped", 0
     for entry in candidates:
@@ -1751,14 +1753,16 @@ def curate_manifest(entries, day, path):
     The topics nearest their starring threshold, and enough undecided
     maps in each to clear it.
 
-    Ordered by the topic's own rotation rather than by how well the
-    scans render, so what is offered is what that topic will actually
-    serve, in the order it will serve it.
+    Suggestions learned from prior image votes come first, with the
+    topic's own rotation breaking ties. Suggestions never become
+    synthetic human stars or vetoes.
 
     Rows carry the same field names the postcard recipe emits, so one
     page shell draws both -- the same arrangement review_page.html
     already has.
     """
+    import review_preferences
+    preferences = review_preferences.current()
     topics = all_topics(entries)
     progress = star_progress(entries, topics)
 
@@ -1778,6 +1782,7 @@ def curate_manifest(entries, day, path):
         cycle = day_index(day) // total
         free = [e for e in order_for(pool, topic, cycle)
                 if str(e["id"]) not in starred() and e["id"] not in vetoed()]
+        free = preferences.rank(free)
         # Never past the budget, so the last topic in is trimmed rather
         # than the file overrunning. A topic that only fits in part is
         # still worth offering: its header says how many more it needs
@@ -1810,6 +1815,7 @@ def curate_manifest(entries, day, path):
         # the picture makes for itself, and probing 552 images to put a
         # number beside it would cost more than it tells anyone.
         "score": None,
+        "suggestion": preferences.advice(entry),
     } for entry in rows.values()]
 
     out = {
