@@ -695,6 +695,41 @@ already holds and loses every day after it.
 
 
 
+## Learning from image reviews
+
+`review_preferences.py` reads the current stars, vetoes and matching caption
+corrections each run. It measures a small, explicit set of subject motifs;
+it does not learn exclusions for countries, archives, or people mentioned in
+text flags. A text flag is not an image vote, and an unreviewed item is not a
+negative example.
+
+The curation page puts **Suggested highlights** first and shows the counts
+behind each suggestion. A motif needs at least 12 stars, at least 80% positive
+image votes, and four distinct reviewed source captions. Other candidates
+are ranked by earlier votes for their themes and subjects, with rotation
+order breaking ties. Suggestions do not add stars. Bird’s-eye views stay
+out of these suggestions and All Maps. The dedicated selection keeps its
+own rotation.
+
+A motif with at least 10 image votes, at least 90% vetoes, and four distinct
+captions is usually skipped in daily selection. An explicit star overrides
+that inference; a veto still wins a star/veto conflict. Curation leaves
+inferred exclusions available, labelled **Usually skipped**, so they can be
+reconsidered. If every existing stand-in is unsuitable, the existing fallback
+remains rather than emptying a cell or borrowing tomorrow's picture. This is
+an evidence-based motif suggestion, not a visual assessment of an unseen scan.
+
+Learning reads the saved votes again on each run and keeps the pool and
+stored decisions intact. Run `python3 review_preferences.py` to inspect
+the motif evidence.
+
+Text flags request editorial cleanup as well as translation. See
+[CAPTION_STYLE.md](CAPTION_STYLE.md) for the place/subject format, sentence case,
+proper-name rules and 120-character limit. New or edited corrections receive
+a style check before the rewrite workflow can merge its PR; old corrections
+are not mass-reformatted. Mechanical checks establish formatting, not accuracy.
+
+
 ## Refreshing the review pages
 
 The device feed, review manifests and generated HTML are separate outputs.

@@ -1593,6 +1593,8 @@ def pick(entries, category, day, check):
         candidates = [e for e in scheduled
                       if not is_land(e) and not unwanted_motif(e)
                       and not (category == "all" and is_birds_eye(e))] or scheduled
+    import review_preferences
+    candidates = review_preferences.current().select(candidates, starred(), vetoed())
     if not check or budget_left() <= 0:
         return candidates[0], "skipped", 0
     for entry in candidates:
@@ -1832,9 +1834,12 @@ def curate_manifest(entries, day, path):
     page shell draws both -- the same arrangement review_page.html
     already has.
     """
+    import review_preferences as motifs
+
     topics = all_topics(entries)
     progress = star_progress(entries, topics)
     preferences = review_preferences(entries)
+    motif_preferences = motifs.current()
 
     short = sorted(
         (STAR_MIN - progress[topic]["starred"], topic)
@@ -1857,6 +1862,7 @@ def curate_manifest(entries, day, path):
                 and not unwanted_motif(e) and not is_birds_eye(e)]
         free.sort(key=lambda entry: highlight_score(entry, preferences),
                   reverse=True)
+        free = motif_preferences.rank(free)
         # Never past the budget, so the last topic in is trimmed rather
         # than the file overrunning. A topic that only fits in part is
         # still worth offering: its header says how many more it needs
@@ -1889,6 +1895,7 @@ def curate_manifest(entries, day, path):
         # the picture makes for itself, and probing 552 images to put a
         # number beside it would cost more than it tells anyone.
         "score": None,
+        "suggestion": motif_preferences.advice(entry),
     } for entry in rows.values()]
 
     out = {
