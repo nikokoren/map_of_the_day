@@ -1463,5 +1463,170 @@
   "was": "Beleg en inname van Namen door de geallieerden, 1695",
   "title": "Siege and capture of Namur by the allies, 1695",
   "note": "Dutch, never translated. 'Beleg en inname' = siege and capture, 'geallieerden' = the allies (the 1695 Allied siege of Namur). 'Namen' is the Dutch name of Namur, not 'names'."
+ },
+ "2001620497": {
+  "note": "Translated the Latin ecclesiastical term as “dioceses,” restored the city names, and dropped the promotional phrase “new and accurate.”",
+  "title": "Map of the dioceses of Stavanger, Bergen and Oslo",
+  "was": "Nova et accurata tabula episcopatvvm Stavangeriensis, Bergensis et Asloiensis"
+ },
+ "2006629903": {
+  "note": "Modernized the early French spelling, read “pts.” as ports, and translated “rades” as roadsteads. Kept the historical name New France and omitted the technical details on the true meridian and magnetic declination, along with the reference to the treatise.",
+  "title": "Chart of the coasts, ports, roadsteads and islands of New France",
+  "was": "Descripsion des costs, pts., rades, illes de la Nouuele France faict selon son vray méridien : avec la déclinaison de la ment de plussieurs endrois selon que le sieur de Castes le franc le démontre en son liure de la mécométrie de l'emnt"
+ },
+ "2012586642": {
+  "note": "Translated the romanized Armenian title as a plan of Yerevan, used the established English spelling of the city name, and rendered the year marker through ordinary English date punctuation.",
+  "title": "Plan of Yerevan, 1920",
+  "was": "Erewani hatakagitsě 1920 tʻ"
+ },
+ "2013593014": {
+  "note": "Translated the singular “expedition” and used the English name Alexander the Great, as identified in the catalogue. Omitted the reference to Rollin’s book.",
+  "title": "Alexander the Great’s expedition",
+  "was": "L'expedition d'Alexandre : pour l'Histoire Ancienne de Mr. Rollin"
+ },
+ "2013593036": {
+  "note": "Translated “sans l’Arabie” as “excluding Arabia” to preserve the map’s stated scope. Dropped the generic descriptors “new” and “general.”",
+  "title": "Map of the Asian provinces of the Ottoman Empire, excluding Arabia",
+  "was": "Nouvelle carte generale des provinces asiatiques de L'empire Ottoman : sans L'Arabie"
+ },
+ "2014588023": {
+  "note": "Used the ship name and purpose from the full English caption. Modernized “Hudson’s Bay” to Hudson Bay, rendered “south Sea” as the Pacific, and used the catalogue’s Northwest Passage terminology. Removed the dedication.",
+  "title": "Voyage of HMS Furnace in search of a Northwest Passage from Hudson Bay to the Pacific",
+  "was": "To Arthur Dobbs Esqr. : this Chart of the Seas, Straits &c. thro' which his Maesty's Sloop Furnace pass'd for discovering a Passage from Hudson's Bay to the south Sea is most humbly dedicated by his most humble and most obedient servant"
+ },
+ "2017585769": {
+  "note": "Translated “hémisphère méridional” as “Southern Hemisphere” and “terres australes” as “southern lands.” Condensed the phrase about seeing those lands more clearly.",
+  "title": "The Southern Hemisphere and its southern lands",
+  "was": "L' hemisphere meridional pour voir plus distinctement les terres australes"
+ },
+ "2021668535": {
+  "note": "Rephrased the English title in sentence case, removed the terminal period, and kept Macedonia as the historical geographic reference.",
+  "title": "The landscape of Macedonia",
+  "was": "The Macedonian Landscape."
+ },
+ "2021668731": {
+  "note": "Preserved the three named regions, including historical Abyssinia. Recast “etc..” as “surrounding regions” to convey the wider coverage and remove the stray punctuation.",
+  "title": "Map of Egypt, Nubia, Abyssinia and surrounding regions",
+  "was": "Map of Egypt, Nubia, Abyssinia, etc.."
+ },
+ "73694442": {
+  "note": "Retained the historical coastal scope and both endpoints of the Mississippi stretch. Used the English names Mississippi and Red River and condensed the list of bays, approaches and manuscript sources.",
+  "title": "Florida and Louisiana’s Gulf coasts, with the Mississippi from its mouths to the Red River",
+  "was": "Carte d'une partie des côtes de la Floride et de la Louisiane, contenant le cours du Mississipi, depuis ses embouchures jusqu' à la Riviere Rouge, l'entrée de la Mobile, et les baies de Pensacola, de Ste. Rose et de S. Joseph. D'apres plusieurs plans manuscrits, levée par des navigateurs et des ingenieurs françois"
+ },
+ "98681209": {
+  "note": "Kept Basutoland, the historical name recorded for present-day Lesotho. The source title already works as a concise English caption.",
+  "title": "Basutoland",
+  "was": "Basutoland"
+ },
+ "gm71002157": {
+  "note": "Used the full source to preserve the map’s coverage beyond Newport and its link to Rochambeau’s army. Condensed the town, port and roadstead under Newport and omitted the incomplete squadron clause and honorific.",
+  "title": "Newport and part of Rhode Island during the French occupation under Rochambeau",
+  "was": "Plan de la ville, port, et rade de Newport, avec une partie de Rhode-Island occupée par l'armée française aux ordres de Mr. Le comte de Rochambeau, et de l'escadre française commandée"
+ },
+ "map51000189": {
+  "note": "Used “atlas” for the collection of maps, modernized the spellings, and retained both the four named parts of the world and the British territorial coverage. Condensed the list of administrative divisions.",
+  "title": "Atlas of Asia, Africa, Europe, America and the territories of Great Britain",
+  "was": "A prospect of the most famovs parts of the vvorld : viz. Asia, Affrica, Europe, America with these kingdomes therein contained : together with all the prouinces, counties and shires, contained in that large theater of Great Brittaines Empire"
+ },
+ "rijks:BI-1892-3415-18": {
+  "note": "Translated “kaart met” as “map showing,” preserved the name Fort Maurits, and kept the source’s approximate date.",
+  "title": "Map showing Fort Maurits, circa 1637",
+  "was": "Kaart met fort Maurits, ca. 1637"
+ },
+ "rijks:BI-1892-3415-22": {
+  "note": "Translated “plattegrond” as “plan” to distinguish it from the overall map. Preserved Fort Elmina and the approximate date range.",
+  "title": "Map with a plan of Fort Elmina, circa 1636–1644",
+  "was": "Kaart met plattegrond van Fort Elmina, ca. 1636-1644"
+ },
+ "rijks:BI-1892-3415-4": {
+  "note": "Used a more natural English word order and preserved Pernambuco and the 1647 date given in the specific map title.",
+  "title": "Map of the Pernambuco coast, 1647",
+  "was": "Kaart van de kust van Pernambuco, 1647"
+ },
+ "rijks:BI-B-FM-067-42": {
+  "note": "Translated “beleg” as “siege” and kept Douai and 1710 to identify the event.",
+  "title": "Map of the siege of Douai, 1710",
+  "was": "Kaart van het beleg van Douai, 1710"
+ },
+ "rijks:NG-2008-60-29": {
+  "note": "Translated “beleg” as “siege,” dropped the generic “city of,” and preserved the historical variant Masulipatnam.",
+  "title": "Siege of Machilipatnam (Masulipatnam)",
+  "was": "Het beleg van de stad Machilipatnam (Masulipatnam)"
+ },
+ "rijks:NG-2008-60-30": {
+  "note": "Translated “plattegrond” as “plan” and used the established English spelling Coromandel Coast. Preserved both recorded forms of the island’s name.",
+  "title": "Plan of the island of Dieuw or Diewij on India’s Coromandel Coast",
+  "was": "Plattegrond van het eiland Dieuw of Diewij aan de Koromandelkust, India"
+ },
+ "rijks:RP-P-1935-1481": {
+  "note": "Translated “met inzet” as “with inset coverage.” Preserved all three inset regions, including the historical name Netherlands Antilles and the source’s geographic reference to the Guinea coast.",
+  "title": "Map of Indonesia with inset coverage of coastal South America, the Netherlands Antilles and the Guinea coast",
+  "was": "Kaart van Indonesië, met inzet van de kust van Zuid-Amerika, de Nederlandse Antillen en de kust van Guinée"
+ },
+ "rijks:RP-P-2003-570": {
+  "note": "Translated “beleg” as “siege,” used the established English name Maurice of Nassau for Maurits, and kept Grave and the event date.",
+  "title": "Maurice of Nassau’s siege of Grave, 1602",
+  "was": "Beleg van Grave door Maurits, 1602"
+ },
+ "rijks:RP-P-AO-2-31": {
+  "note": "Rendered the Dutch compound as “plan of Leeuwarden’s fortifications” and preserved the city name.",
+  "title": "Plan of Leeuwarden’s fortifications",
+  "was": "Vestingplattegrond van Leeuwarden"
+ },
+ "rijks:RP-P-AO-3-45A-2": {
+  "note": "Rendered the Dutch compound as “plan of Zwolle’s fortifications” and preserved the city name.",
+  "title": "Plan of Zwolle’s fortifications",
+  "was": "Vestingplattegrond van Zwolle"
+ },
+ "rijks:RP-P-BI-1040": {
+  "note": "Translated “beleg” as “siege,” used the established English name Ostend, and kept the source’s event year.",
+  "title": "Siege of Ostend, 1604",
+  "was": "Beleg van Oostende, 1604"
+ },
+ "rijks:RP-P-OB-80.418": {
+  "note": "Translated “bij Katwijk” as “near Katwijk” and made the foundations the feature shown on the coastal plan. Preserved both proper names.",
+  "title": "Plan of the coast near Katwijk showing the foundations of Brittenburg",
+  "was": "Plan van de kust bij Katwijk met de fundamenten van Brittenburg"
+ },
+ "rijks:RP-P-OB-81.329": {
+  "note": "Translated “beleg” as “siege,” kept Maastricht, and used 1632 as the date of the depicted siege.",
+  "title": "Map of the siege of Maastricht, 1632",
+  "was": "Kaart van het beleg van Maastricht, 1632"
+ },
+ "rijks:RP-P-OB-83.034-141": {
+  "note": "Translated the plural “kaarten” as “maps,” used the standard spelling Bitche for Biche, and preserved the other names and approximate date.",
+  "title": "Maps of Fort Louis, Trier, Bitche and Homburg, circa 1702",
+  "was": "Kaarten van Fort Louis, Trier, Biche en Homburg, ca. 1702"
+ },
+ "rijks:RP-P-OB-83.034-255": {
+  "note": "Translated the nautical term “rede” as “roadstead,” led with Toulon, and preserved the approximate date.",
+  "title": "Toulon. The roadstead, circa 1702",
+  "was": "Rede van Toulon, ca. 1702"
+ },
+ "rijks:RP-P-OB-83.034-280": {
+  "note": "Translated “Vlaamse kust” as “Flemish coast” and retained the approximate date in readable English.",
+  "title": "Map of the Flemish coast, circa 1702",
+  "was": "Kaart van de Vlaamse kust, ca. 1702"
+ },
+ "rijks:RP-P-OB-83.035-210": {
+  "note": "Translated “plattegronden” as “plans” and kept all four place names in their source forms, along with the date.",
+  "title": "Plans of Wesel, Burick, Rees and Schenckenschans, 1726",
+  "was": "Plattegronden van Wesel, Burick, Rees en Schenckenschans, 1726"
+ },
+ "rijks:RP-P-OB-83.036-108": {
+  "note": "Used the established English name Battle of Marsaglia and kept the event date from the caption.",
+  "title": "Map of the Battle of Marsaglia, 1693",
+  "was": "Kaart met de slag bij Marsaglia, 1693"
+ },
+ "rijks:RP-P-OB-83.296": {
+  "note": "Translated “beleg” as “siege” and retained “plan,” Lille and the year of the event.",
+  "title": "Plan of the siege of Lille, 1708",
+  "was": "Plan van het beleg van Lille, 1708"
+ },
+ "rijks:RP-P-OB-83.389": {
+  "note": "Translated “Geallieerden” as “allied,” retained both the landing and the expedition, and used the accented spelling Cádiz. Kept “near” and the event date.",
+  "title": "Map of the allied landing and expedition near Cádiz, 1702",
+  "was": "Kaart van de landing en expeditie van de Geallieerden bij Cadiz, 1702"
  }
 }
