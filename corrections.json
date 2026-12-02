@@ -1628,5 +1628,35 @@
   "note": "Translated “Geallieerden” as “allied,” retained both the landing and the expedition, and used the accented spelling Cádiz. Kept “near” and the event date.",
   "title": "Map of the allied landing and expedition near Cádiz, 1702",
   "was": "Kaart van de landing en expeditie van de Geallieerden bij Cadiz, 1702"
+ },
+ "2014588596": {
+  "note": "Translated “paskaert” as “nautical chart” and shortened the charter reference. The caption retains southern Europe as well as the African and American coasts covered by the Dutch West India Company’s charter. Omitted the explanation of how the projection adjusts latitude.",
+  "title": "West Indies nautical chart showing southern Europe and the African and American coasts in the Dutch charter",
+  "was": "West-Indische paskaert waer in de graden der breedde over weder zijden vande middellijn wassende so vergrooten dat die geproportioneert sijn tegen hunne nevenstaende graden der lengde. vertonende behalve Europaes zuydelijcste alle de seekusten van Africa en America, begrepen in 't Octroy bij de H.M.H. Staten Generael der vereenigde Nederl. verleent aende Generale West Indische Compagnie"
+ },
+ "84696980": {
+  "note": "Translated the Latin description of Peru, retained La Florida as the historical regional name, and rendered “Gvastecan reg” as “the Huasteca region.” Combined the three titles and omitted the creator credit.",
+  "title": "Maps of gold-bearing Peru, La Florida, and the Huasteca region",
+  "was": "Pervviae avriferae regionis typvs / La Florida / auctore Hieron. Chiaues ; Gvastecan reg"
+ },
+ "gm71005173": {
+  "note": "Translated “zu utsushi” as “copy of a map” and kept Edo and Chōroku to preserve the historical place name and the era represented by the original map.",
+  "title": "Copy of a map of Edo from the Chōroku era",
+  "was": "Chōroku Edo zu utsushi"
+ },
+ "rijks:RP-P-2018-3435(R)": {
+  "note": "Translated “vestingplattegrond” as “plan of the fortifications” and “haven” as “harbor.” Kept Livorno and used the place-first format.",
+  "title": "Livorno. Plan of the fortifications and harbor",
+  "was": "Vestingplattegrond van Livorno met de haven"
+ },
+ "rijks:RP-P-OB-83.034-316": {
+  "note": "Translated “Franse zuidkust bij Saint-Tropez” as “France’s southern coast near Saint-Tropez.” Omitted the approximate map date, which belongs in the year field.",
+  "title": "Map of France’s southern coast near Saint-Tropez",
+  "was": "Kaart van de Franse zuidkust bij Saint-Tropez, ca. 1702"
+ },
+ "rijks:RP-P-OB-83.037-25": {
+  "note": "Translated “plattegrond” as “plan,” kept the fort’s name, and omitted the approximate catalogue date range.",
+  "title": "Plan of Fort Louis",
+  "was": "Plattegrond van Fort Louis, ca. 1701-1713"
  }
 }
