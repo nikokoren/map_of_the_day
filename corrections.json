@@ -1658,5 +1658,30 @@
   "note": "Translated “plattegrond” as “plan,” kept the fort’s name, and omitted the approximate catalogue date range.",
   "title": "Plan of Fort Louis",
   "was": "Plattegrond van Fort Louis, ca. 1701-1713"
+ },
+ "74692884": {
+  "note": "Used “neighboring lands” for “pays voisins” to preserve the map’s broad historical scope. Omitted the dedication to Rouillé and his official titles.",
+  "title": "Map of Louisiana and neighboring lands",
+  "was": "Carte de la Louisiane et des pays voisins, dédiée à M. Rouillé, sécretaire d'État, ayant le Département de la marine"
+ },
+ "rijks:BI-1892-3415-3": {
+  "note": "Translated the Dutch title as “Map of the coast of Brazil” and retained 1647 from the source caption. The existing English wording already reads naturally.",
+  "title": "Map of the coast of Brazil, 1647",
+  "was": "Kaart van de kust van Brazilië, 1647"
+ },
+ "rijks:BI-B-FM-067-43": {
+  "note": "Translated “legerkamp” as “encampment” to identify the camp as the subject. Put Douai first and kept 1710 as the siege date.",
+  "title": "Douai. Allied encampment during the siege of 1710",
+  "was": "Legerkamp van de Geallieerden bij het beleg van Douai, 1710"
+ },
+ "rijks:NG-501-32": {
+  "note": "Translated “zeekaart” as “nautical chart” and used the established English names for both waterways.",
+  "title": "Nautical chart of the Strait of Gibraltar and the Bay of Tangier",
+  "was": "Zeekaart van de straat van Gibraltar en de baai van Tanger"
+ },
+ "rijks:RP-P-2003-547": {
+  "note": "Translated “beleg en inname” as “siege and capture.” Preserved the name Sint-Andries, used the English form Maurice of Nassau for Maurits, and kept 1600 as the event date.",
+  "title": "Siege and capture of Sint-Andries by Maurice of Nassau, 1600",
+  "was": "Beleg en inname van Sint-Andries door Maurits, 1600"
  }
 }
