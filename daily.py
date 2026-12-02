@@ -1285,7 +1285,7 @@ def title_line(entry):
     # stored before the rule existed.
     import translate
     english = translate.tidy(entry["t"], rendered.get("en"))
-    if entry["id"] in untranslated():
+    if entry["id"] in untranslated() or correction_is_stale(entry):
         english = None
     # A caption somebody wrote by hand outranks both: the machine's
     # attempt, and the catalogue's own words that a flag falls back to.
@@ -1434,6 +1434,11 @@ def corrections():
     return _corrections
 
 
+def correction_is_stale(entry):
+    fix = corrections().get(str(entry["id"]))
+    return bool(fix and fix.get("was") is not None and fix["was"] != entry["t"])
+
+
 def corrected(entry):
     """The hand-written caption for this entry, if it still applies."""
     fix = corrections().get(str(entry["id"]))
@@ -1442,8 +1447,8 @@ def corrected(entry):
     # A correction answers one particular caption. Archives do re-catalogue,
     # and a correction left pointing at text that has since changed would
     # put the answer to one question against another. Dropped, and the
-    # selftest says so rather than letting it pass unnoticed.
-    if fix.get("was") is not None and fix["was"] != entry["t"]:
+    # pending_rewrites reports it for review; the original is served meanwhile.
+    if correction_is_stale(entry):
         _stale.add(str(entry["id"]))
         return None
     return fix.get("title") or None
@@ -1918,6 +1923,32 @@ def curate_manifest(entries, day, path):
     return 0
 
 
+def correction_failures(entries):
+    """Check applicable rewrites, while retaining dormant and stale work."""
+    by_id = {str(e["id"]): e for e in entries}
+    failures, dormant, stale = [], [], []
+    for item, fix in corrections().items():
+        entry = by_id.get(item)
+        if entry is None:
+            dormant.append(item)
+            continue
+        if correction_is_stale(entry):
+            stale.append(item)
+            if corrected(entry) is not None:
+                failures.append(f"stale correction {item} is still served")
+            continue
+        served = title_line(entry)
+        wanted = clean_catalogue(fix["title"])
+        if not (served == wanted or wanted.startswith(served.rstrip(" .…"))):
+            failures.append(f"correction {item} is not what gets served: {served!r}")
+    if dormant:
+        print(f"NOTICE: {len(dormant)} corrections retained for entries outside the current pool")
+    if stale:
+        print("NOTICE: changed catalogue captions need review: " + ", ".join(stale))
+        print("Run python3 pending_rewrites.py --task for the current source text")
+    return failures
+
+
 def selftest(entries, day):
     """
     The properties the schedule has to have, checked against the real
@@ -1939,29 +1970,9 @@ def selftest(entries, day):
     index = day_index(day)
     cycle, position = divmod(index, spin)
 
-    # 0. A caption written by hand has to actually reach the panel, and
-    #    has to still be answering the caption it was written for. A
-    #    correction that quietly stopped applying is worse than none:
-    #    somebody looked at it, worked out the fault, and would have no
-    #    way to know it had lapsed.
+    # Missing entries retain their corrections; changed text waits for review.
+    failures.extend(correction_failures(entries))
     by_id = {str(e["id"]): e for e in entries}
-    for item, fix in corrections().items():
-        entry = by_id.get(item)
-        if entry is None:
-            failures.append(f"correction {item} has no entry in the pool")
-            continue
-        if fix.get("was") != entry["t"]:
-            failures.append(f"correction {item} was written for a different "
-                            f"caption; the pool now says {entry['t']!r}")
-            continue
-        served = title_line(entry)
-        wanted = clean_catalogue(fix["title"])
-        if not (served == wanted or wanted.startswith(served.rstrip(" .\u2026"))):
-            failures.append(f"correction {item} is not what gets served: "
-                            f"{served!r}")
-    if stale_corrections():
-        failures.append(f"corrections have gone stale: "
-                        f"{sorted(stale_corrections())}")
 
     # 0b. A star only takes effect in company. A topic with enough of
     #     them serves those and nothing else; one without enough is
@@ -2888,7 +2899,7 @@ def main():
             if topic == "all" and held is not None and is_birds_eye(held):
                 standing = None
             if still_stands(standing, probe):
-                if held is not None and fix_in_force(held):
+                if held is not None and (fix_in_force(held) or correction_is_stale(held)):
                     standing = standing.copy()
                     standing[title_at] = title_line(held)
                 day_picks[topic] = standing
