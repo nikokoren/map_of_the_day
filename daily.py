@@ -1949,6 +1949,28 @@ def correction_failures(entries):
     return failures
 
 
+def stand_in_failures(entries, key, day, near_days=NEAR_DAYS):
+    """Check neighbours inside the actual (possibly starred) rotation."""
+    span = len(preferred(entries))
+    if not span:
+        return [f"{key}: no rotation to check"]
+    stand_ins = {e["id"] for e in candidates_for(entries, key, day)[1:]}
+    if not stand_ins:
+        return [f"{key}: no stand-in at all on {day.isoformat()}"]
+    failures = []
+    for near in range(-near_days, near_days + 1):
+        neighbour = day + timedelta(days=near)
+        # A cycle boundary reshuffles the order independently. Uniqueness
+        # is guaranteed inside a cycle, not between different shuffles.
+        if day_index(neighbour) // span != day_index(day) // span:
+            continue
+        scheduled = candidates_for(entries, key, neighbour)[0]["id"]
+        if scheduled in stand_ins:
+            failures.append(f"{key}: a stand-in on {day.isoformat()} is the "
+                            f"map scheduled for {neighbour.isoformat()}")
+    return failures
+
+
 def selftest(entries, day):
     """
     The properties the schedule has to have, checked against the real
@@ -2122,26 +2144,14 @@ def selftest(entries, day):
     smallest = min(topics, key=lambda s: len(maps_for(entries, s)))
     for topic in ("all", smallest):
         sub = maps_for(entries, topic)
-        span = len(sub)
+        # Stars can shorten a 221-map topic to a 105-map rotation.
+        # Cycle boundaries must use the same pool as candidates_for.
+        span = len(preferred(sub))
         for offset in (0, 1, 2, span // 3):
             d = day + timedelta(days=offset)
             if day_index(d) // span != day_index(day) // span:
                 continue
-            stand_ins = {e["id"] for e in candidates_for(sub, topic, d)[1:]}
-            if not stand_ins:
-                failures.append("{}: no stand-in at all on {}"
-                                .format(topic, d.isoformat()))
-                break
-            for near in range(-NEAR_DAYS, NEAR_DAYS + 1):
-                n = d + timedelta(days=near)
-                if day_index(n) // span != day_index(d) // span:
-                    continue
-                clash = candidates_for(sub, topic, n)[0]["id"]
-                if clash in stand_ins:
-                    failures.append(
-                        "{}: a stand-in on {} is the map scheduled for {}"
-                        .format(topic, d.isoformat(), n.isoformat()))
-                    break
+            failures.extend(stand_in_failures(sub, topic, d))
 
     # 5c. The carry-forward contract. A published day is only safe to
     #     copy across if the row still means what the markup will unpack,
