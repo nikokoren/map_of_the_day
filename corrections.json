@@ -404,11 +404,7 @@
   "title": "Map of Antwerp with the position of the enemy army, 12 December 1832",
   "note": "Never translated; the archive's own Dutch, rendered. 'stelling' = position; 'Vijandelijke Armee' = the enemy army. Not expanded further than the caption does."
  },
- "rijks:RP-P-1889-A-15245": {
-  "was": "Wereldkaart met het koloniale Britse Rijk, 1886",
-  "title": "World map with the colonial British Empire, 1886",
-  "note": "Never translated; the archive's own Dutch, rendered. 'Wereldkaart' = world map; 'met' = with."
- },
+ "rijks:RP-P-1889-A-15245": {"was": "Wereldkaart met het koloniale Britse Rijk, 1886", "title": "World map of the colonial British Empire", "note": "Never translated; the archive's own Dutch, rendered. 'Wereldkaart' = world map; 'met' = with. Editorial review: removed the title year because it repeats the separately displayed production year; preserved the place and subject, with sentence case and a complete display caption."},
  "rijks:RP-P-1896-A-19368-1071": {
   "was": "Plattegrond van Zierikzee",
   "title": "Plan of Zierikzee",
@@ -429,11 +425,7 @@
   "title": "Map of the siege of Arras by the French, 1640",
   "note": "Never translated; the archive's own Dutch, rendered. 'beleg' = siege; 'Fransen' = the French."
  },
- "rijks:RP-P-1909-388": {
-  "was": "Plattegrond van de citadel van Rijssel, 1708",
-  "title": "Plan of the citadel of Lille (Rijssel), 1708",
-  "note": "Never translated; the archive's own Dutch, rendered. Rijssel is the Dutch name for Lille; both given since the map is a Dutch one."
- },
+ "rijks:RP-P-1909-388": {"was": "Plattegrond van de citadel van Rijssel, 1708", "title": "Lille (Rijssel). Plan of the citadel", "note": "Never translated; the archive's own Dutch, rendered. Rijssel is the Dutch name for Lille; both given since the map is a Dutch one. Editorial review: removed the title year because it repeats the separately displayed production year; preserved the place and subject, with sentence case and a complete display caption."},
  "rijks:RP-P-1909-484": {
   "was": "Slag bij Steenkerke, 1692",
   "title": "Battle of Steenkerke, 1692",
@@ -444,11 +436,7 @@
   "title": "Map of the siege and capture of Sas van Gent, 1644",
   "note": "Never translated; the archive's own Dutch, rendered. 'beleg en verovering' = siege and conquest; Sas van Gent is a name."
  },
- "rijks:RP-P-1939-1428": {
-  "was": "Plattegrond van Alkmaar, 1597",
-  "title": "Plan of Alkmaar, 1597",
-  "note": "Never translated; the archive's own Dutch, rendered. Alkmaar is a name."
- },
+ "rijks:RP-P-1939-1428": {"was": "Plattegrond van Alkmaar, 1597", "title": "Plan of Alkmaar", "note": "Never translated; the archive's own Dutch, rendered. Alkmaar is a name. Editorial review: removed the title year because it repeats the separately displayed production year; preserved the place and subject, with sentence case and a complete display caption."},
  "rijks:RP-P-1956-131": {
   "was": "Plattegrond van Rouen",
   "title": "Plan of Rouen",
@@ -519,11 +507,7 @@
   "title": "Plan of Amsterdam, 1482",
   "note": "Never translated; the archive's own Dutch, rendered. Plattegrond = ground plan."
  },
- "rijks:RP-P-AO-9-41": {
-  "was": "Kaart met een ontwerp voor de bedijking van de Haarlemmermeer, 1641",
-  "title": "Map with a design for the embankment of the Haarlemmermeer, 1641",
-  "note": "Never translated; the archive's own Dutch, rendered. 'bedijking' = enclosing with dikes (reclamation); Haarlemmermeer is a name."
- },
+ "rijks:RP-P-AO-9-41": {"was": "Kaart met een ontwerp voor de bedijking van de Haarlemmermeer, 1641", "title": "Haarlemmermeer. Proposed embankment plan", "note": "Never translated; the archive's own Dutch, rendered. 'bedijking' = enclosing with dikes (reclamation); Haarlemmermeer is a name. Editorial review: removed the title year because it repeats the separately displayed production year; preserved the place and subject, with sentence case and a complete display caption."},
  "rijks:RP-P-OB-50.151": {
   "was": "Kaart van de kusten van Vlaanderen, Normandië en Engeland",
   "title": "Map of the coasts of Flanders, Normandy and England",
@@ -849,11 +833,7 @@
   "title": "Western Asia",
   "note": "Vorder-Asien is German for Western Asia (literally 'Fore-Asia', the German term for the Near East / Southwest Asia). Heinrich Kiepert map, Berlin 1855."
  },
- "2021668585": {
-  "was": "Colonia Agrippina (Present-Day Cologne) Accurately Described in the Year 1571.",
-  "title": "Colonia Agrippina (Present-Day Cologne) Accurately Described in the Year 1571",
-  "note": "Already English, but flagged only because it was never translated; nothing to translate. Colonia Agrippina is the Roman and Latin name of Cologne and is kept as a name. Only the trailing full stop is dropped."
- },
+ "2021668585": {"was": "Colonia Agrippina (Present-Day Cologne) Accurately Described in the Year 1571.", "title": "Cologne (Colonia Agrippina). City plan", "note": "Already English, but flagged only because it was never translated; nothing to translate. Colonia Agrippina is the Roman and Latin name of Cologne and is kept as a name. Only the trailing full stop is dropped. Editorial review: removed the title year because it repeats the separately displayed production year; preserved the place and subject, with sentence case and a complete display caption."},
  "2021668721": {
   "was": "Nautical Planisphere.",
   "title": "Nautical Planisphere",
@@ -1004,11 +984,7 @@
   "title": "Plan of Amsterdam with a view of the city, 1300",
   "note": "Never translated: Dutch was published as is. 'Plattegrond' is a ground plan of a town, 'stadsgezicht' a view of the city."
  },
- "rijks:RP-P-1908-2394": {
-  "was": "Plattegrond van de stad Gent, 1838",
-  "title": "Plan of the city of Ghent, 1838",
-  "note": "Never translated: Dutch was published as is. 'Gent' is Ghent, the Belgian city, and stays a name."
- },
+ "rijks:RP-P-1908-2394": {"was": "Plattegrond van de stad Gent, 1838", "title": "Plan of the city of Ghent", "note": "Never translated: Dutch was published as is. 'Gent' is Ghent, the Belgian city, and stays a name. Editorial review: removed the title year because it repeats the separately displayed production year; preserved the place and subject, with sentence case and a complete display caption."},
  "rijks:RP-P-AO-16-110": {
   "was": "Beleg van Breda, 1624-1625",
   "title": "Siege of Breda, 1624-1625",
@@ -1149,11 +1125,7 @@
   "title": "Siege of Dunkirk, 1646",
   "note": "Dutch, never translated. 'Beleg' = siege; 'Duinkerken' is the Dutch name of Dunkirk (French Dunkerque), a place name, not vocabulary."
  },
- "00560609": {
-  "was": "Plano ichnographico de la ciudad de Mexico que demuestra el reglamento general de sus calles asi para la comodidad y hermosura, como para la correccion y extirpacion de las maldades ge. hay en sus barrios, por la infinidad de sitios escondidos, callejones sin transito, ruinas y paderones que las ocasionan, a pesar del zelo de los justics. de orden del Exmo. Sr. Conde Revilla Gigedo por el Mtro. Mayor D. Ignacio Castera, año de 1794",
-  "title": "Ichnographic plan of the city of Mexico, showing the general regulation of its streets, both for comfort and beauty and for the correction and eradication of the evils found in its districts, owing to the infinity of hidden places, dead-end alleys, ruins and paderones that cause them, despite the zeal of the justices. By order of the Most Excellent Lord Count of Revilla Gigedo, by Master Mayor Don Ignacio Castera, year 1794",
-  "note": "Spanish (18th-c. spelling), never translated. 'Ichnographico' = ground-plan (ichnography), not a stray word; 'Mtro. Mayor' = Maestro Mayor, the city's chief architect; 'ge.' = que and 'justics.' = justicias are abbreviations; 'Revilla Gigedo' (viceroy) and 'Ignacio Castera' are names. 'paderones' is left as written (probably paredones, ruined walls, but the caption does not say). Written against the re-catalogued caption."
- },
+ "00560609": {"was": "Plano ichnographico de la ciudad de Mexico que demuestra el reglamento general de sus calles asi para la comodidad y hermosura, como para la correccion y extirpacion de las maldades ge. hay en sus barrios, por la infinidad de sitios escondidos, callejones sin transito, ruinas y paderones que las ocasionan, a pesar del zelo de los justics. de orden del Exmo. Sr. Conde Revilla Gigedo por el Mtro. Mayor D. Ignacio Castera, año de 1794", "title": "Mexico City. Street plan for the improvement and regulation of the city", "note": "Spanish (18th-c. spelling), never translated. 'Ichnographico' = ground-plan (ichnography), not a stray word; 'Mtro. Mayor' = Maestro Mayor, the city's chief architect; 'ge.' = que and 'justics.' = justicias are abbreviations; 'Revilla Gigedo' (viceroy) and 'Ignacio Castera' are names. 'paderones' is left as written (probably paredones, ruined walls, but the caption does not say). Written against the re-catalogued caption. Editorial review: removed the title year because it repeats the separately displayed production year; preserved the place and subject, with sentence case and a complete display caption. Condensed the street-regulation purpose and omitted the commissioning and creator boilerplate already covered by credits."},
  "2003623130": {
   "was": "Plan de la Nouvelle Orleans",
   "title": "Plan of New Orleans",
@@ -1474,11 +1446,7 @@
   "title": "Chart of the coasts, ports, roadsteads and islands of New France",
   "was": "Descripsion des costs, pts., rades, illes de la Nouuele France faict selon son vray méridien : avec la déclinaison de la ment de plussieurs endrois selon que le sieur de Castes le franc le démontre en son liure de la mécométrie de l'emnt"
  },
- "2012586642": {
-  "note": "Translated the romanized Armenian title as a plan of Yerevan, used the established English spelling of the city name, and rendered the year marker through ordinary English date punctuation.",
-  "title": "Plan of Yerevan, 1920",
-  "was": "Erewani hatakagitsě 1920 tʻ"
- },
+ "2012586642": {"was": "Erewani hatakagitsě 1920 tʻ", "title": "Plan of Yerevan", "note": "Translated the romanized Armenian title as a plan of Yerevan, used the established English spelling of the city name, and rendered the year marker through ordinary English date punctuation. Editorial review: removed the title year because it repeats the separately displayed production year; preserved the place and subject, with sentence case and a complete display caption."},
  "2013593014": {
   "note": "Translated the singular “expedition” and used the English name Alexander the Great, as identified in the catalogue. Omitted the reference to Rollin’s book.",
   "title": "Alexander the Great’s expedition",
@@ -1609,11 +1577,7 @@
   "title": "Map of the Flemish coast, circa 1702",
   "was": "Kaart van de Vlaamse kust, ca. 1702"
  },
- "rijks:RP-P-OB-83.035-210": {
-  "note": "Translated “plattegronden” as “plans” and kept all four place names in their source forms, along with the date.",
-  "title": "Plans of Wesel, Burick, Rees and Schenckenschans, 1726",
-  "was": "Plattegronden van Wesel, Burick, Rees en Schenckenschans, 1726"
- },
+ "rijks:RP-P-OB-83.035-210": {"was": "Plattegronden van Wesel, Burick, Rees en Schenckenschans, 1726", "title": "Plans of Wesel, Burick, Rees and Schenckenschans", "note": "Translated “plattegronden” as “plans” and kept all four place names in their source forms, along with the date. Editorial review: removed the title year because it repeats the separately displayed production year; preserved the place and subject, with sentence case and a complete display caption."},
  "rijks:RP-P-OB-83.036-108": {
   "note": "Used the established English name Battle of Marsaglia and kept the event date from the caption.",
   "title": "Map of the Battle of Marsaglia, 1693",
