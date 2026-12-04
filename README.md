@@ -443,6 +443,26 @@ table plus a sweep asserting nothing else leaks.
 
 ## Seeing what it will show
 
+For marketplace screenshots, use the frozen [showcase.json](showcase.json)
+feed. Its default is Nicolas Desliens's **Portolan world map**, made in 1566
+([LOC item 2021668638](https://www.loc.gov/item/2021668638/), WDL 15490).
+The caption is `Portolan world map`, with `by Nicolas Desliens, 1566` beneath
+it. The supplied full-size scan is served at the recipe's normal
+`!1872,1404` colour resolution, preserving the whole map without cropping.
+
+```bash
+python3 showcase.py --date 2026-12-04
+```
+
+For a screenshot, temporarily use
+`https://raw.githubusercontent.com/nikokoren/map_of_the_day/main/showcase.json`
+as the polling URL, then restore `today.json`. You can also paste the contents
+of `showcase.json` into preview data. Every day and settings combination falls
+back to the same map, including when the frozen fixture's dates are past.
+This changes the showcase only; the daily rotation and votes stay intact.
+The fixture uses the current seven-field `pick_fields` contract, replacing
+the older nine-field Algiers example.
+
 Whether the pool is *interesting* is not something a filter can decide, so
 there is a tool for putting the question in front of a person:
 

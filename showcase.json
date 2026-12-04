@@ -2,78 +2,77 @@
  "cell_keys": [],
  "cells": [],
  "credit": "Library of Congress",
- "date": "2026-09-12",
- "day_index": 20708,
+ "date": "2026-12-04",
+ "day_index": 20791,
  "days": {
-  "20707": {
+  "20790": {
    "all": [
-    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:57:2:wdl_17572:253/full/!1872,1404/0/default.jpg",
-    "View of Algiers, Seat of Power of the Saracens",
-    "1575",
-    "Braun, Georg, 1540 or 1541-1622",
-    "Cologne : Philippe Galle, 1575",
-    "Shown here is one of the earliest printed maps of the city of Algiers.",
-    "Algeria",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:49:0:wdl_15490:T0000001/full/!1872,1404/0/default.jpg",
+    "Portolan world map",
+    "1566",
+    "by Nicolas Desliens, 1566",
+    "",
     "All Maps",
-    "2021668695"
+    "2021668638"
    ]
   },
-  "20708": {
+  "20791": {
    "all": [
-    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:57:2:wdl_17572:253/full/!1872,1404/0/default.jpg",
-    "View of Algiers, Seat of Power of the Saracens",
-    "1575",
-    "Braun, Georg, 1540 or 1541-1622",
-    "Cologne : Philippe Galle, 1575",
-    "Shown here is one of the earliest printed maps of the city of Algiers.",
-    "Algeria",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:49:0:wdl_15490:T0000001/full/!1872,1404/0/default.jpg",
+    "Portolan world map",
+    "1566",
+    "by Nicolas Desliens, 1566",
+    "",
     "All Maps",
-    "2021668695"
+    "2021668638"
    ]
   },
-  "20709": {
+  "20792": {
    "all": [
-    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:17:57:2:wdl_17572:253/full/!1872,1404/0/default.jpg",
-    "View of Algiers, Seat of Power of the Saracens",
-    "1575",
-    "Braun, Georg, 1540 or 1541-1622",
-    "Cologne : Philippe Galle, 1575",
-    "Shown here is one of the earliest printed maps of the city of Algiers.",
-    "Algeria",
+    "https://tile.loc.gov/image-services/iiif/service:gdc:gdcwdl:wd:l_:15:49:0:wdl_15490:T0000001/full/!1872,1404/0/default.jpg",
+    "Portolan world map",
+    "1566",
+    "by Nicolas Desliens, 1566",
+    "",
     "All Maps",
-    "2021668695"
+    "2021668638"
    ]
   }
  },
- "default_day": "20708",
+ "default_day": "20791",
  "era_options": [
+  {
+   "key": "era-pre-1700",
+   "label": "Before 1700",
+   "size": 6140
+  },
   {
    "key": "era-1700s",
    "label": "The 1700s",
-   "size": 4971
+   "size": 6140
   },
   {
    "key": "era-1800-1849",
    "label": "1800 - 1849",
-   "size": 4971
+   "size": 6140
   },
   {
    "key": "era-1850-1869",
    "label": "1850 - 1869",
-   "size": 4971
+   "size": 6140
   },
   {
    "key": "era-1870-1899",
    "label": "1870 - 1899",
-   "size": 4971
+   "size": 6140
   },
   {
    "key": "era-1900-1929",
    "label": "1900 - 1929",
-   "size": 4971
+   "size": 6140
   }
  ],
- "generated": "2026-09-12T22:48:10Z",
+ "generated": "2026-12-04T22:32:34Z",
  "heading": "MAP OF THE DAY",
  "item_url_prefix": "https://www.loc.gov/item/",
  "keys_by_label": {
@@ -86,21 +85,19 @@
   "image",
   "title_short",
   "year",
-  "creator",
-  "published",
-  "description_short",
+  "byline",
   "place",
   "category_label",
   "item_id"
  ],
- "pool_size": 4971,
+ "pool_size": 6140,
  "rights": "No known restrictions on publication",
  "source": "Library of Congress, Geography and Map Division",
  "theme_options": [
   {
    "key": "all",
    "label": "All Maps",
-   "size": 4971
+   "size": 6140
   }
  ]
 }
