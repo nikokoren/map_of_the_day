@@ -1683,5 +1683,15 @@
   "note": "Translated “beleg en inname” as “siege and capture.” Preserved the name Sint-Andries, used the English form Maurice of Nassau for Maurits, and kept 1600 as the event date.",
   "title": "Siege and capture of Sint-Andries by Maurice of Nassau, 1600",
   "was": "Beleg en inname van Sint-Andries door Maurits, 1600"
+ },
+ "2021668460": {
+  "note": "Integrated the parenthetical geographic scope into the English title, used sentence case, and removed the final period.",
+  "title": "Portolan chart of the Old World",
+  "was": "Portolan Chart (Old World)."
+ },
+ "rijks:RP-P-OB-77.350": {
+  "note": "Used Namur, the established English name for Namen, and translated the military lines and siege from Dutch. Omitted the generic map wording and kept the year to identify the siege.",
+  "title": "Allied lines at the siege of Namur, 1695",
+  "was": "Kaart met de linies van de geallieerden bij het beleg van Namen, 1695"
  }
 }
