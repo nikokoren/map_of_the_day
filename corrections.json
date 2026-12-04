@@ -1657,5 +1657,20 @@
   "note": "Used Namur, the established English name for Namen, and translated the military lines and siege from Dutch. Omitted the generic map wording and kept the year to identify the siege.",
   "title": "Allied lines at the siege of Namur, 1695",
   "was": "Kaart met de linies van de geallieerden bij het beleg van Namen, 1695"
+ },
+ "2021668321": {
+  "note": "Kept Brazil as the geographic focus, identified the item as a map, and removed the trailing period.",
+  "title": "Map of Brazil",
+  "was": "Brazil."
+ },
+ "2021668638": {
+  "note": "Used sentence case and added the map type documented in the catalogue. Omitted 1566 because it dates the map’s creation.",
+  "title": "Portolan world map",
+  "was": "World Map, 1566."
+ },
+ "rijks:RP-P-OB-83.034-311": {
+  "note": "Translated “bij Gibraltar” as “near Gibraltar” to preserve the map’s geographic scope. Omitted the approximate date because it dates the map itself.",
+  "title": "Map of Spain’s southern coast near Gibraltar",
+  "was": "Kaart van de Spaanse zuidkust bij Gibraltar, ca. 1702"
  }
 }
