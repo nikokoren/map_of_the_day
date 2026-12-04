@@ -1246,8 +1246,8 @@
  },
  "rijks:RP-P-1909-393": {
   "was": "Beleg van Bergen, 1709",
-  "title": "Siege of Mons (Bergen), 1709",
-  "note": "Dutch, never translated. 'Bergen' here is the Dutch name of Mons in Hainaut (siege of 1709), not Bergen in Norway or Bergen op Zoom; both names given so neither is lost."
+  "title": "Siege of Mons (Bergen)",
+  "note": "Caption edited by the owner on the review page."
  },
  "rijks:RP-P-1909-441": {
   "was": "Beleg van Breda, 1637",
@@ -1665,9 +1665,9 @@
   "was": "Carte de la Louisiane et des pays voisins, dédiée à M. Rouillé, sécretaire d'État, ayant le Département de la marine"
  },
  "rijks:BI-1892-3415-3": {
-  "note": "Translated the Dutch title as “Map of the coast of Brazil” and retained 1647 from the source caption. The existing English wording already reads naturally.",
-  "title": "Map of the coast of Brazil, 1647",
-  "was": "Kaart van de kust van Brazilië, 1647"
+  "was": "Kaart van de kust van Brazilië, 1647",
+  "title": "Map of the coast of Brazil",
+  "note": "Caption edited by the owner on the review page."
  },
  "rijks:BI-B-FM-067-43": {
   "note": "Translated “legerkamp” as “encampment” to identify the camp as the subject. Put Douai first and kept 1710 as the siege date.",
