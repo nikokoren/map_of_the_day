@@ -9,8 +9,9 @@ today.json has, so the recipe renders it without knowing the difference
 -- point the plugin's polling URL at it, take the screenshot, point it
 back.
 
-    python3 showcase.py --id 2006627265
-    python3 showcase.py --id 2021668695   # the 1575 view of Algiers
+    python3 showcase.py                 # Desliens's 1566 portolan world map
+    python3 showcase.py --date 2026-12-04
+    python3 showcase.py --id 2021668695  # the previous Algiers showcase
 """
 
 import argparse
@@ -25,17 +26,12 @@ import daily  # noqa: E402
 
 OUT = os.path.join(HERE, "showcase.json")
 
-# Georg Braun's view of Algiers, Cologne 1575 -- ships in the harbour, a
-# figure in the foreground, the city walls drawn in elevation. Chosen
-# over 1,279 measured candidates by rendering the shortlist at panel
-# size and 2-bit depth and reading the captions it would produce.
-#
-# Eckebrecht's 1630 double-hemisphere world map (2006627265) is the
-# better picture and loses on words: its description says the sheet
-# "appears to be a later reprinting", which is not what a shop window
-# wants. Algiers gets "Shown here is one of the earliest printed maps of
-# the city of Algiers", which is.
-DEFAULT_HERO = "2021668695"
+# Nicolas Desliens's 1566 portolan world map, selected by the owner for
+# marketplace previews. The catalogue's exact scan is WDL 15490:
+# service:gdc:gdcwdl:wd:l_:15:49:0:wdl_15490:T0000001.
+# Use the approved caption and normal byline from daily.py; the year
+# belongs in the separate year/byline fields, rather than twice in the title.
+DEFAULT_HERO = "2021668638"
 
 
 def main():
