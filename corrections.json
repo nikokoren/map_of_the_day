@@ -1713,5 +1713,30 @@
   "was": "Rail road map of Ohio 1873",
   "title": "Rail road map of Ohio",
   "note": "Caption edited by the owner on the review page."
+ },
+ "2008621656": {
+  "note": "Translated the French title and used the established English spelling Indochina, preserving the map’s eastern scope.",
+  "title": "Map of eastern Indochina",
+  "was": "Carte de l'Indo-Chine orientale"
+ },
+ "2021668660": {
+  "note": "Rewrote the English caption to identify the ocean liner routes described in the catalogue. Removed 1914 because the catalogue identifies it as the publication year and the display already supplies it.",
+  "title": "Africa. Ocean liner routes between Germany and Africa",
+  "was": "Africa, 1914."
+ },
+ "74696144": {
+  "note": "Translated the historical German name for the Gulf of Mexico and rendered ‘islands of America’ as ‘Caribbean islands’ using the catalogue’s geographic scope. Omitted the reference to the work in which the map appeared.",
+  "title": "The Gulf of Mexico and the Caribbean islands",
+  "was": "Karte von dem Mexicanischen Meerbusen und dem Inseln von America, zur Allgemeinen Historie der Reisen"
+ },
+ "75693282": {
+  "note": "Translated the French title, used the standard hyphenation of Marie-Galante, and omitted the technical scale descriptor ‘réduite.’",
+  "title": "Map of the islands of Guadeloupe, Marie-Galante, and Les Saintes",
+  "was": "Carte réduite des isles de la Guadeloupe, Marie Galante, et les Saintes"
+ },
+ "rijks:RP-P-2019-836": {
+  "note": "Translated the Dutch plattegrond as ‘plan’ to convey the city layout and kept the place name Delfshaven.",
+  "title": "Plan of Delfshaven",
+  "was": "Plattegrond van Delfshaven"
  }
 }
