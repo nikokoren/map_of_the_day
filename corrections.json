@@ -1738,5 +1738,35 @@
   "note": "Translated the Dutch plattegrond as ‘plan’ to convey the city layout and kept the place name Delfshaven.",
   "title": "Plan of Delfshaven",
   "was": "Plattegrond van Delfshaven"
+ },
+ "2002623931": {
+  "note": "Rendered the discoveries by Russian ships as “Russian maritime discoveries” and retained the North American coasts and neighboring lands. Omitted “new,” the historical description of the coasts as unknown, and the subtitle about eyewitness accounts and other sources.",
+  "title": "Russian maritime discoveries along the coasts of North America and in neighboring lands",
+  "was": "Nouvelle carte des découvertes faites par les vaisseaux russiens aux côtes inconnues de l'Amérique Septentrionale avec les pais adiacents : dressées sur des memoires authentiques de ceux qui ont assisté a ces découvertes et sur d'autres connoissances"
+ },
+ "2021668306": {
+  "note": "Identified the item as a map and retained the place names as recorded in the source title. The catalogue description links the map to present-day Guerrero, so the caption preserves the title’s historical wording without substituting a modern location.",
+  "title": "Map of Muchitlan, Tlaxcala, Mexico",
+  "was": "Muchitlan, Tlaxcala, Mexico."
+ },
+ "2021668478": {
+  "note": "Recast the English title in sentence case and kept the focus on Argentina’s railways. Removed 1899 because it repeats the displayed publication year and the title gives no separate event date.",
+  "title": "Railways of Argentina",
+  "was": "Argentine Railways, 1899."
+ },
+ "2021668560": {
+  "note": "Changed the English title to sentence case and preserved “Old World” as the historical geographic term. Removed 1752 because it repeats the displayed publication year.",
+  "title": "Map of the Old World",
+  "was": "Map of the Old World, 1752."
+ },
+ "2021668655": {
+  "note": "Changed the English title to sentence case and kept the formal country name. Removed 1858 because it repeats the displayed publication year.",
+  "title": "General map of the Republic of El Salvador",
+  "was": "General Map of the Republic of El Salvador, 1858."
+ },
+ "gm71000991": {
+  "note": "Translated « plan » as “map” and used “New York City” to clarify the geographic scope confirmed by the catalogue description. Removed the opening catalogue bracket.",
+  "title": "Map of New York City and the surrounding islands",
+  "was": "[Plan de New-York et des îles environnantes"
  }
 }
