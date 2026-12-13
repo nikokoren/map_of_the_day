@@ -1768,5 +1768,70 @@
   "note": "Translated « plan » as “map” and used “New York City” to clarify the geographic scope confirmed by the catalogue description. Removed the opening catalogue bracket.",
   "title": "Map of New York City and the surrounding islands",
   "was": "[Plan de New-York et des îles environnantes"
+ },
+ "2006627624": {
+  "note": "Used the catalogue's geographic scope to clarify the English title. Omitted Diego Ribero's attribution from the headline and removed 1529 because the display date already gives the date of the original map. The catalogue separately lists a possible publication date of 1840 for the tracing.",
+  "title": "Map of the Western Hemisphere",
+  "was": "Map of America by Diego Ribero 1529"
+ },
+ "2021668654": {
+  "note": "Preserved the formal country name, dropped the generic modifier ‘General,’ and removed 1858 because it repeats the publication and display year.",
+  "title": "Map of the Republic of Nicaragua",
+  "was": "General Map of the Republic of Nicaragua, 1858."
+ },
+ "73693345": {
+  "note": "Kept the city and state and added the viewpoint recorded in the catalogue. Removed 1867 because it repeats the publication and display year.",
+  "title": "Bloomington, Illinois. Bird's-eye view",
+  "was": "Bloomington, Illinois 1867"
+ },
+ "74692774": {
+  "note": "Translated the Latin geographic scope using the established English names and retained the historical provincial designation supported by the French parallel title. Omitted the technical description of the map's reduction and survey sources, along with Sauthier's credit.",
+  "title": "Map of the provinces of New York and New Jersey",
+  "was": "Mappa geographica Provinciæ Nova Eboraci ab Anglis New-York dictæ ex ampliori delineatione ad exactas dimensiones concinnata in arctius spatium redacta cura Claudii Josephi Sauthier cui accedit Nova Jersey ex topographicis observationibus"
+ },
+ "74696183": {
+  "note": "Used established English names for the Antilles and the Lucayan Islands. In this historical Caribbean map title, ‘mer du Nord’ refers to the North Atlantic.",
+  "title": "The Greater and Lesser Antilles, the Lucayan Islands, and part of the North Atlantic",
+  "was": "Les grandes et petites isles Antilles, et les iles Lucayes avec une partie de la mer du Nord"
+ },
+ "75694800": {
+  "note": "Recast ‘Aero-view’ as the catalogue's ‘bird's-eye view’ and kept the city and state wording from the source. Removed 1923 because it repeats the publication and display year.",
+  "title": "Monroe, New York. Bird's-eye view",
+  "was": "Aero-view of Monroe, New York 1923"
+ },
+ "75696606": {
+  "note": "Kept the city and state and added the viewpoint recorded in the catalogue. Removed 1892 because it repeats the publication and display year.",
+  "title": "Waco, Texas. Bird's-eye view",
+  "was": "Waco, Texas 1892"
+ },
+ "rijks:BI-B-FM-067-29": {
+  "note": "Translated ‘kaart’ as ‘map’ and ‘beleg’ as ‘siege.’ Kept 1706 because it identifies the siege and also happens to match the display and catalogue year.",
+  "title": "Map of the siege of Ath, 1706",
+  "was": "Kaart van het beleg van Ath, 1706"
+ },
+ "rijks:BI-B-FM-075-39": {
+  "note": "Translated ‘beleg’ as ‘siege,’ correcting the displayed ‘Bay.’ Kept 1709 because it identifies the siege and also happens to match the display and catalogue year.",
+  "title": "Siege of Tournai, 1709",
+  "was": "Beleg van Tournai, 1709"
+ },
+ "rijks:RP-P-1935-1483": {
+  "note": "Used the established historical name ‘Dutch East Indies’ and rendered ‘deel rechtsboven’ as ‘upper-right section’ to distinguish this part of the map.",
+  "title": "Map of the Dutch East Indies, upper-right section",
+  "was": "Kaart van Nederlands-Oost-Indië, deel rechtsboven"
+ },
+ "rijks:RP-P-2003-545": {
+  "note": "Translated ‘beleg en verovering’ as ‘siege and capture’ and kept the place name Groenlo. Retained 1597 as the event year because the print dates to 1608–1610.",
+  "title": "Siege and capture of Groenlo, 1597",
+  "was": "Beleg en verovering van Groenlo, 1597"
+ },
+ "rijks:RP-P-2003-555": {
+  "note": "Translated ‘beleg en verovering’ as ‘siege and capture’ and kept the place name Lingen. Retained 1597 as the event year because the print dates to 1608–1610.",
+  "title": "Siege and capture of Lingen, 1597",
+  "was": "Beleg en verovering van Lingen, 1597"
+ },
+ "rijks:RP-P-2003-563": {
+  "note": "Translated ‘beleg en inname’ as ‘siege and capture’ and used the established English name Maurice of Nassau for Maurits. Retained 1601 as the event year because the print dates to 1610–1612.",
+  "title": "Maurice of Nassau's siege and capture of Rheinberg, 1601",
+  "was": "Beleg en inname van Rheinberg door Maurits, 1601"
  }
 }
