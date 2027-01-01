@@ -1683,6 +1683,38 @@ def selftest():
     check("and the refiling does not lose the record",
           len(out) == 1 and out[0]["id"] == "rijks:x")
 
+    # Nothing was put into English for two months: every argos pack
+    # raised UnpicklingError loading its stanza tokenizer, and the loop
+    # threw the exception away. Both halves are checked here, because
+    # translate.py has no selftest of its own.
+    import translate as tr
+    try:
+        from argostranslate import settings
+    except ImportError:
+        check("argos is not installed, so there is nothing to choose", True)
+    else:
+        chose = tr.plain_chunking()
+        if hasattr(settings, "chunk_type") and getattr(
+                settings, "ChunkType", None) is not None:
+            check("stanza is left out of the splitting, so no pack "
+                  "loads a tokenizer",
+                  chose and settings.chunk_type == settings.ChunkType.MINISBD,
+                  repr(getattr(settings, "chunk_type", None)))
+        else:
+            check("this argos cannot choose a splitter, and says so "
+                  "rather than pretending", not chose)
+    for name, (done, failed, want) in {
+            "a run that translated nothing and failed is not a success":
+                (0, 4916, 1),
+            "a run that translated nothing and tried nothing is fine":
+                (0, 0, 0),
+            "a run that got some through is a success despite failures":
+                (120, 30, 0),
+            "and a clean run is a success": (5000, 0, 0)}.items():
+        check(name, tr.run_status(done, failed) == want,
+              "translated {}, failed {} -> {}".format(
+                  done, failed, tr.run_status(done, failed)))
+
     check("the Rijksmuseum has a quota bucket of its own",
           RIJKS_CATEGORY not in {c for c, _, _, _ in SOURCES})
     check("and no reader setting names a category",
