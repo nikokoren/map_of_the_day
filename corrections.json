@@ -1720,9 +1720,9 @@
   "was": "Carte de l'Indo-Chine orientale"
  },
  "2021668660": {
-  "note": "Rewrote the English caption to identify the ocean liner routes described in the catalogue. Removed 1914 because the catalogue identifies it as the publication year and the display already supplies it.",
-  "title": "Africa. Ocean liner routes between Germany and Africa",
-  "was": "Africa, 1914."
+  "was": "Africa, 1914.",
+  "title": "Ocean liner routes between Germany and Africa",
+  "note": "Caption edited by the owner on the review page."
  },
  "74696144": {
   "note": "Translated the historical German name for the Gulf of Mexico and rendered ‘islands of America’ as ‘Caribbean islands’ using the catalogue’s geographic scope. Omitted the reference to the work in which the map appeared.",
