@@ -956,6 +956,7 @@
   "rijks:RP-P-OB-77.255",
   "rijks:RP-P-OB-77.350",
   "rijks:RP-P-OB-80.418",
+  "rijks:RP-P-OB-80.435",
   "rijks:RP-P-OB-81.327",
   "rijks:RP-P-OB-81.329",
   "rijks:RP-P-OB-81.352",
@@ -1670,7 +1671,7 @@
   "rijks:RP-P-OB-83.389",
   "rijks:RP-P-OB-83.406"
  ],
- "reviewed_to": "2027-01-13",
+ "reviewed_to": "2027-01-17",
  "star_revisions": {
   "2021668628": 1,
   "2021668490": 1,
