@@ -178,6 +178,23 @@ DESC_REJECT = ["braille", "relief model", "globe gores"]
 # is over three years of daily picks in a single category and eleven
 # years across the whole pool.
 PER_CATEGORY_CAP = 1200
+# Buckets allowed to hold more than the default. The Rijksmuseum's own
+# bucket filled to 1,200 in the single run that created it and has sat
+# there since, with 3,435 resolved maps outside the pool and nowhere to
+# go. It is also the only non-American holding of any size, and the one
+# the older eras were widened for, so the maps it is keeping out are the
+# ones the catalogue is thinnest in: 2,025 from before 1700 and 1,159
+# from the 1700s, against a pool whose oldest era exists because of it.
+#
+# 5,000 takes the whole resolved set with room to grow. They do not all
+# arrive at once: measuring is budgeted per run, so this fills over
+# about three refreshes.
+CATEGORY_CAPS = {}
+
+
+def cap_for(category):
+    """How many maps this bucket may hold."""
+    return CATEGORY_CAPS.get(category, PER_CATEGORY_CAP)
 # Categories are quota buckets, not anything a reader picks: each one is
 # a Library of Congress collection, capped so no single collection can
 # swamp the pool. daily.py never reads this field -- what a reader
@@ -192,6 +209,7 @@ PER_CATEGORY_CAP = 1200
 # install has chosen changes, and the LoC world maps stop being
 # displaced.
 RIJKS_CATEGORY = "rijksmuseum"
+CATEGORY_CAPS[RIJKS_CATEGORY] = 5000
 
 
 def pooled(record):
@@ -238,7 +256,7 @@ def cap_key(entry, quality, curated):
 
 
 def cap_categories(candidates, quality, stats=None):
-    """Thin each quota bucket down to PER_CATEGORY_CAP.
+    """Thin each quota bucket down to its cap.
 
     Over the buckets the candidates actually carry, not the ones SOURCES
     lists: a bucket no LoC collection feeds -- the Rijksmuseum's -- would
@@ -255,9 +273,10 @@ def cap_categories(candidates, quality, stats=None):
     for category in sorted({e["k"] for e in candidates}):
         group = [e for e in candidates if e["k"] == category]
         group.sort(key=lambda e: cap_key(e, quality, curated))
-        if len(group) > PER_CATEGORY_CAP:
-            stats["over category cap"] += len(group) - PER_CATEGORY_CAP
-        kept.extend(group[:PER_CATEGORY_CAP])
+        cap = cap_for(category)
+        if len(group) > cap:
+            stats["over category cap"] += len(group) - cap
+        kept.extend(group[:cap])
     return kept
 
 POOL_VERSION = 1
@@ -1671,14 +1690,36 @@ def selftest():
                                  encoding="utf-8").read())
     # The bucket no collection feeds is the one the cap used to skip,
     # which dropped every map in it instead of thinning it.
+    rijks_cap = cap_for(RIJKS_CATEGORY)
     own = [dict(plain, id="r%d" % i, k=RIJKS_CATEGORY)
-           for i in range(PER_CATEGORY_CAP + 5)]
+           for i in range(rijks_cap + 5)]
     capped = cap_categories(own, {"plain": [255, 255]})
-    check("and its maps are thinned to the cap, not dropped",
-          len(capped) == PER_CATEGORY_CAP,
+    check("and its maps are thinned to its cap, not dropped",
+          len(capped) == rijks_cap,
           "kept {} of {}".format(len(capped), len(own)))
     check("and a bucket under the cap keeps all of it",
           len(cap_categories(own[:3], {"plain": [255, 255]})) == 3)
+
+    # The Rijksmuseum's cap is its own; everything else keeps the default.
+    check("the Rijksmuseum may hold more than a collection bucket",
+          rijks_cap > PER_CATEGORY_CAP,
+          "{} vs {}".format(rijks_cap, PER_CATEGORY_CAP))
+    check("and it is raised far enough to take what is resolved",
+          rijks_cap >= 4635,
+          "{} for 4,635 resolved".format(rijks_cap))
+    check("and a collection bucket is left at the default",
+          all(cap_for(c) == PER_CATEGORY_CAP
+              for c, _, _, _ in SOURCES))
+    check("and a bucket nobody named gets the default too",
+          cap_for("a-bucket-that-does-not-exist") == PER_CATEGORY_CAP)
+    # Two buckets at once, so a raised cap cannot leak into its neighbour.
+    mixed = ([dict(plain, id="r%d" % i, k=RIJKS_CATEGORY) for i in range(1500)]
+             + [dict(plain, id="p%d" % i, k="panoramas") for i in range(1500)])
+    got = Counter(e["k"] for e in
+                              cap_categories(mixed, {"plain": [255, 255]}))
+    check("a raised cap does not raise the bucket beside it",
+          got["panoramas"] == PER_CATEGORY_CAP and got[RIJKS_CATEGORY] == 1500,
+          "{}".format(dict(got)))
 
     check("a hand-written caption keeps its map under the cap",
           cap_key(fixed, best, {"00552972"}) <
