@@ -1833,5 +1833,205 @@
   "note": "Translated ‘beleg en inname’ as ‘siege and capture’ and used the established English name Maurice of Nassau for Maurits. Retained 1601 as the event year because the print dates to 1610–1612.",
   "title": "Maurice of Nassau's siege and capture of Rheinberg, 1601",
   "was": "Beleg en inname van Rheinberg door Maurits, 1601"
+ },
+ "00556401": {
+  "note": "Straightforward translation. The title has no date.",
+  "title": "Map of Australia",
+  "was": "Carte de l'Australie"
+ },
+ "2001624908": {
+  "note": "Silently corrected 'Mississipi' using the catalogue's own '[i.e. Mississippi]'. Translated 'dressée sur un grand nombre de mémoires entrautres sur ceux de Mr. le Maire' as a reference to Le Maire's memoirs. The 'Mr. le Maire' in the machine translation is a person's name, not 'the Mayor'.",
+  "title": "Louisiana and the course of the Mississippi, drawn from many memoirs, notably Le Maire's",
+  "was": "Carte de la Louisiane et du cours du Mississipi [i.e. Mississippi]: dressée sur un grand nombre de mémoires entrautres sur ceux de Mr. le Maire"
+ },
+ "2003627096": {
+  "note": "Already English. Removed the catalogue ' ; ' separator, used normal punctuation, and modernised 'Chili' to Chile. Kept both maps in scope.",
+  "title": "Maps of Brazil, Bolivia, Paraguay and Uruguay, and of Chile",
+  "was": "Map of Brazil, Bolivia, Paraguay, and Uruguay ; Map of Chili"
+ },
+ "2003630399": {
+  "note": "Removed the brackets. Read 'Unabhängigkeitskreiges' as a typo for 'Unabhängigkeitskrieges' (War of Independence). The earlier 'Independence Cream' was a machine-translation error. 'Pennsylvanien' becomes Pennsylvania. The title has no date.",
+  "title": "Ten maps and views of the battlefields of the American War of Independence in Pennsylvania and New York",
+  "was": "[Zehn Karten und Ansichten den Schlachtfelden des amerikanischen Unabhängigkeitskreiges in den Staaten Pennsylvanien und New York]"
+ },
+ "2004629169": {
+  "note": "Removed the catalogue brackets. The description says the item is a double harbour chart of La Coruña and El Ferrol, so I used 'Harbours of' and kept both place names. 'El Ferrol' is the standard form, not 'The Ferrol'.",
+  "title": "Harbours of La Coruña and El Ferrol, Spain",
+  "was": "[La Coruña. El Ferrol, Spain]"
+ },
+ "2005625339": {
+  "note": "Kept the historical names Barbary, Nigritia and Guinea rather than modernising them. Dropped the generic 'Carte de' because the item is a map anyway.",
+  "title": "Barbary, Nigritia and Guinea",
+  "was": "Carte de la Barbarie, de la Nigritie, et de la Guinée"
+ },
+ "2006629785": {
+  "note": "'Aufnahmen' is a cartographic term for surveys, not 'recordings'. Used the current English name Beijing for Peking.",
+  "title": "Surveys in the mountain country north and west of Beijing",
+  "was": "Aufnahmen im Gebirgslande nördlich und westlich von Peking"
+ },
+ "2013593028": {
+  "note": "Translated the Latin. 'Potissimum' means above all or especially. The title has no date. The description confirms the subject is Alexander the Great.",
+  "title": "Alexander the Great's empire and expedition through Europe, Africa and especially Asia",
+  "was": "Alexandri magni imperium et expeditio per Europam, per Africam et potissimum per Asiam"
+ },
+ "2013593037": {
+  "note": "Translated 'bearbeitet nach den besten und neusten ... Quellen' as compiled from the latest sources. Removed the imprint details (the Vienna military geographic institute), which belong in the credit. Removed 1874 because it repeats the production year.",
+  "title": "General map of Central Asia, compiled from the latest Russian and English sources",
+  "was": "General-Karte von Central-Asien : bearbeitet nach den besten und neusten russischen u. englischen Quellen im K. K. milit. geografischen Institute in Wien 1874"
+ },
+ "2017585768": {
+  "note": "'Hemisphere meridional' is the southern hemisphere. Translated 'terres australes' as southern lands, which is the historical concept, not a specific place name. Used normal English word order.",
+  "title": "Southern hemisphere, for a clearer view of the southern lands",
+  "was": "Hemisphere meridional pour voir plus distinctement les terres australes"
+ },
+ "2021668283": {
+  "note": "Already English. Kept the historical name Chōsen, with a gloss of Korea drawn from the catalogue description. Applied sentence case and removed the trailing full stop.",
+  "title": "Detailed map of the country of Chōsen (Korea)",
+  "was": "Detailed Map of the Country of Chōsen."
+ },
+ "2021668624": {
+  "note": "Already correct. Only the trailing full stop was removed.",
+  "title": "Aden Protectorate",
+  "was": "Aden Protectorate."
+ },
+ "2021668725": {
+  "note": "Already English. Applied sentence case and removed the trailing full stop.",
+  "title": "Physical map of the Indian Ocean",
+  "was": "Physical Map of the Indian Ocean."
+ },
+ "2021668727": {
+  "note": "Already English. Removed the trailing full stop and kept the historical names.",
+  "title": "Abyssinia, or the Empire of Prester John",
+  "was": "Abyssinia, or the Empire of Prester John."
+ },
+ "73694932": {
+  "note": "Translated 'pays contestez' as disputed territories and 'colonies angloises' as English colonies. The earlier machine text misread 'ou sont representez' as 'or are represented by'. Kept the historical name New France.",
+  "title": "Canada and Louisiana, forming New France, and the English colonies, with the disputed territories",
+  "was": "Carte du Canada et de la Louisiane qui forment la Nouvelle France et des colonies angloises ou sont representez les pays contestez"
+ },
+ "73695947": {
+  "note": "Kept the historical French colonial name Saint-Domingue instead of the 'Saint Domingo' used in the machine text. The context confirms the island is Hispaniola.",
+  "title": "Island of Saint-Domingue",
+  "was": "Isle de Saint Domingue"
+ },
+ "73696469": {
+  "note": "Used the English word 'Bay' and kept the historical name Saint-Domingue. The context confirms the bay is in Haiti.",
+  "title": "Plan of Saint Louis Bay on the island of Saint-Domingue",
+  "was": "Plan de la Baye Saint Louis dans l'isle de St. Domingue"
+ },
+ "74691152": {
+  "note": "Translated 'plaza' as fortress, its military sense, supported by the Fortification subject heading, and 'isla Española' as Hispaniola. Removed the trailing semicolon.",
+  "title": "Plan of the fortress and city of Santo Domingo, capital of Hispaniola",
+  "was": "Plano de la plaza y ciudad de Santo Domingo, capital de la isla Española;"
+ },
+ "84696159": {
+  "note": "The pinyin 'Yuenan quan jing yu tu' reads Yuenan (Vietnam), quan jing (the whole territory) and yu tu (map). The context and description confirm Vietnam. The title has no date.",
+  "title": "Complete map of Vietnam",
+  "was": "Yuenan quan jing yu tu"
+ },
+ "99466749": {
+  "note": "Translated the Latin: 'Hiberniae' is Ireland, 'Britannicae Insulae' a British island, and 'descripto' is a slip for 'descriptio' (description). The catalogue subject confirms Ireland.",
+  "title": "New description of Ireland, a British island",
+  "was": "Hiberniae, Britannicae Insvlae nova descripto"
+ },
+ "gm71000632": {
+  "note": "Expanded 'Br: Gen: August' to Brig. Gen. Augustine and corrected the spelling. Dropped 'in South [sic] America' as superfluous and flagged by the archive. Kept 1779 because it dates the siege, although it matches the production year.",
+  "title": "Savannah, Georgia. French and rebel siege, defended by Brig. Gen. Augustine Prevost, 1779",
+  "was": "Plan of the French and rebells sieg[e] of Savannah in Georgia, in South [sic] America, deffend: t[h]rough the Br: Gen: August Prevost, 1779"
+ },
+ "gm71000980": {
+  "note": "Modernised the spelling 'Missisipi' to Mississippi. Translated 'relations les plus modernes' as most recent accounts. The title has no date.",
+  "title": "The course of the Mississippi River according to the most recent accounts",
+  "was": "Le cours du fleuve Missisipi selon les relations les plus modernes"
+ },
+ "rijks:BI-1892-3415-31": {
+  "note": "Translated 'Plattegrond' as plan. Kept the 'ca. 1636–1644' date. It differs from the 1645–1647 production range, so it probably marks the period depicted. Kept the 'ca.' to preserve the uncertainty. Added no location because none is supplied.",
+  "title": "Fort Ceulen and surroundings. Plan, ca. 1636–1644",
+  "was": "Plattegrond van fort Ceulen en omgeving, ca. 1636-1644"
+ },
+ "rijks:BI-1892-3415-5": {
+  "note": "Dropped the generic 'Kaart van'. Kept 1647. It matches the end of the 1645–1647 production range, but its role is unclear and it may be the date of the depicted survey or event. I preserved it rather than guess.",
+  "title": "Coast of Pernambuco near the island of Itamaracá, 1647",
+  "was": "Kaart van de kust van Pernambuco bij het eiland Itamaracá, 1647"
+ },
+ "rijks:BI-1892-3415-58": {
+  "note": "Used the English spelling Chile. Removed 'ca. 1625' because it matches the start of the 1625–1629 production range and reads as a production estimate rather than a depicted event.",
+  "title": "Map of part of the coast of Chile",
+  "was": "Kaart van een deel van de kust van Chili, ca. 1625"
+ },
+ "rijks:BI-B-FM-066-18": {
+  "note": "Translated 'Slag bij' as Battle of. Kept 1704, which is the battle date, even though it equals the production year.",
+  "title": "Battle of Höchstädt, 1704",
+  "was": "Slag bij Höchstädt, 1704"
+ },
+ "rijks:BI-B-FM-066-20": {
+  "note": "Kept 1705, the battle date, even though it equals the production year.",
+  "title": "Map of the Battle of Cassano, 1705",
+  "was": "Kaart van de slag bij Cassano, 1705"
+ },
+ "rijks:NG-934-3": {
+  "note": "Translated 'Afstands-wijzer' as distance guide. The title has no date.",
+  "title": "Distance guide to the Kingdom of the Netherlands",
+  "was": "Afstands-wijzer van het Koningrijk der Nederlanden"
+ },
+ "rijks:RP-P-1911-311": {
+  "note": "Translated Nederlands-Indië as the Dutch East Indies, the established English name. The title has no date.",
+  "title": "Map of the former colony of the Dutch East Indies",
+  "was": "Kaart van de voormalige kolonie Nederlands-Indië"
+ },
+ "rijks:RP-P-1925-115": {
+  "note": "Translated 'Belegeringsplattegrond' as siege plan. Used the established English name Namur for Namen.",
+  "title": "Siege plan of Namur",
+  "was": "Belegeringsplattegrond van Namen"
+ },
+ "rijks:RP-P-2003-557": {
+  "note": "Translated 'Beleg' as Siege. Kept 1592. It is the siege date and differs from the 1608–1610 production range.",
+  "title": "Siege of Steenwijk, 1592",
+  "was": "Beleg van Steenwijk, 1592"
+ },
+ "rijks:RP-P-AO-15-166-3": {
+  "note": "Translated 'Vestingplattegrond' as fortification plan. The title has no date.",
+  "title": "Fortification plan of Goes",
+  "was": "Vestingplattegrond van Goes"
+ },
+ "rijks:RP-P-OB-80.435": {
+  "note": "Kept 1573–1574, the siege period, which differs from the 1717 production year. Used an en dash for the range.",
+  "title": "Map of the siege of Leiden, 1573–1574",
+  "was": "Kaart van het beleg van Leiden, 1573-1574"
+ },
+ "rijks:RP-P-OB-81.327": {
+  "note": "Kept 1632, the siege date, even though it equals the production year. Kept 'Grote' as 'Large' because it distinguishes this sheet.",
+  "title": "Large map of the siege of Maastricht, 1632",
+  "was": "Grote kaart van het beleg van Maastricht, 1632"
+ },
+ "rijks:RP-P-OB-81.352": {
+  "note": "Translated 'Verovering van de vesting' as capture of the fortress. Kept 1632, the event date, which differs from the 1649–1651 production range.",
+  "title": "Capture of the fortress of Limburg, 1632",
+  "was": "Verovering van de vesting Limburg, 1632"
+ },
+ "rijks:RP-P-OB-81.500A": {
+  "note": "Translated 'beleg' as siege. Kept the name 'Huis te Gennep'. Removed '(hoofdblad)', which means main sheet and is sheet-level catalogue detail. Kept 1641, the siege date, even though it equals the production year.",
+  "title": "Map of the siege of Huis te Gennep, 1641",
+  "was": "Kaart van het beleg van Huis te Gennep (hoofdblad), 1641"
+ },
+ "rijks:RP-P-OB-83.034-139": {
+  "note": "Translated 'Plattegrond' as plan. Removed 'ca. 1702' because it repeats the 1702–1703 production range.",
+  "title": "Plan of the fort of Mont Royal",
+  "was": "Plattegrond van het fort Mont Royal, ca. 1702"
+ },
+ "rijks:RP-P-OB-83.034-162": {
+  "note": "Translated 'Plattegrond' as plan. Removed 'ca. 1702' because it repeats the 1702–1703 production range, which is shown separately.",
+  "title": "Plan of the port of Algiers",
+  "was": "Plattegrond van de haven van Algiers, ca. 1702"
+ },
+ "rijks:RP-P-OB-83.034-282": {
+  "note": "Translated the Dutch. Removed 'ca. 1702' because it repeats the 1702–1703 production range.",
+  "title": "Map of the French coast between Dieppe and Honfleur",
+  "was": "Kaart van de Franse kust tussen Dieppe en Honfleur, ca. 1702"
+ },
+ "rijks:RP-P-OB-83.037-38": {
+  "note": "Translated 'Beleg' as Siege. The earlier 'Bay of Bonn' was a mistranslation. Kept 1703, the siege date, even though it falls in the 1703–1714 production range.",
+  "title": "Siege of Bonn, 1703",
+  "was": "Beleg van Bonn, 1703"
  }
 }
